@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "code_review": "./agent.py:agent"
+  },
+  "env": ".env"
+}
